@@ -22,9 +22,9 @@ RUN uv sync --locked --no-dev --no-editable
 # ---- runtime ----
 FROM python:3.15-slim-trixie
 
-ARG PG_MAJOR=18
+ARG PG_MAJOR=19
 
-# PostgreSQL 18 client from the official PGDG repository (pg_dump)
+# PostgreSQL 19 client from the official PGDG repository (pg_dump)
 RUN apt-get update \
  && apt-get install -y --no-install-recommends ca-certificates curl gnupg \
  && install -d /usr/share/postgresql-common/pgdg \
